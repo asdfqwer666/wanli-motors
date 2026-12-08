@@ -49,6 +49,13 @@ npm run dev                     # 开发模式 http://localhost:3000
 - 只有 `usageStatus: approved` 且 `copyrightStatus: approved` 的外部参考图才允许进入前台媒体注册表
 - 当前未经书面或明确许可的官网 / 媒体候选图均不下载、不上线；车型不完全匹配时保留演示图并显示免责声明
 
+## 首页品牌实拍图
+
+双品牌展台的实拍图仅用于展示品牌，不作为具体车型配置或门店库存的照片，不进入车型媒体注册表。WebP 本地副本沿用各原图的许可，网页图注中标明作者、原始来源、许可及处理方式：
+
+- `public/images/brands/auman-est.webp`：[Auman EST – Energy Super Truck](https://commons.wikimedia.org/wiki/File:Auman_EST_-_Energy_Super_Truck.jpg)，© Spielvogel / Wikimedia Commons，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。缩放、转为 WebP。
+- `public/images/brands/chenglong-h5.webp`：[乘龙 H5 系列，摄于洛阳](https://commons.wikimedia.org/wiki/File:A_Dongfeng-Liuqi_Chenglong_H5_tractor_truck_in_Luoyang.jpg)，Kevauto / Wikimedia Commons，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。缩放、模糊车牌、转为 WebP。
+
 ## 发布说明
 
 - 代码托管于 GitHub（asdfqwer666），部署至 Vercel（`https://<repo>.vercel.app`）
